@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Jorge Saldaña Carretero
 
-<!--
-**josalca07/josalca07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Sobre mí
+Actualmente estoy estudiando 1º de DAW y aprendiendo a usar herramientas de control de versiones como Git y GitHub. 
 
-Here are some ideas to get you started:
+- 🎓 **Estudiante de:** 1º DAW
+- 💻 **Intereses:** Desarrollo Web, Inteligencia Artificial, Ciberseguridad
+- 🛠️ **Habilidades en aprendizaje:** Java, HTML, CSS, JavaScript.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📊 Mis Estadísticas de GitHub
+
+![Estadísticas de josalca07](https://github-readme-stats.vercel.app/api?username=josalca07&show_icons=true&theme=radical)
+
+---
+
+## 📫 Contacto
+- **Correo:** jsalcar877@g.educaand.es
